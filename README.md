@@ -1,71 +1,39 @@
-# WooCommerce AJAX Popup Search
+# 🔍 WooCommerce AJAX Popup Search
 
-AJAX-powered live search popup for WooCommerce stores. Provides instant search results as users type.
+![WordPress](https://img.shields.io/badge/WordPress-Ready-21759b.svg?logo=wordpress)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-Compatible-96588a.svg?logo=woocommerce)
+![PHP](https://img.shields.io/badge/PHP-7.4+-777BB4.svg)
+![jQuery](https://img.shields.io/badge/jQuery-AJAX-0769AD.svg)
 
-## Features
+A lightweight and fast WordPress plugin that enhances your WooCommerce store with a real-time AJAX-powered search popup. It allows customers to find products instantly without page reloads.
 
-- ✅ Real-time AJAX search
-- ✅ Beautiful popup interface
-- ✅ Product search with images and prices
-- ✅ Fast and lightweight
-- ✅ Mobile responsive
-- ✅ No page reload required
+## 🌟 Features
 
-## Requirements
+*   **Real-time AJAX Search:** Displays product results as the user types.
+*   **Popup Interface:** Clean, modern modal popup overlay for a distraction-free search experience.
+*   **Product Details:** Shows product thumbnails, titles, and prices directly in the search results.
+*   **Performance Optimized:** Minimized database queries to keep your site running fast.
+*   **Seamless Integration:** Plugs right into standard WooCommerce environments without theme conflicts.
 
-- WordPress 5.0+
-- WooCommerce 4.0+
-- PHP 7.4+
+## ⚙️ Installation
 
-## Installation
+1.  **Download the Plugin:**
+    Clone or download this repository as a `.zip` file.
+    ```bash
+    git clone https://github.com/canekremdura/WooCommerce-AJAX-Popup-Search.git
+    ```
 
-### Via WordPress Admin
+2.  **Upload to WordPress:**
+    *   Upload the plugin folder to your `/wp-content/plugins/` directory, OR
+    *   Go to your WordPress Admin Dashboard -> Plugins -> Add New -> Upload Plugin and upload the `.zip` file.
 
-1. Download the plugin ZIP file
-2. Go to **Plugins → Add New → Upload Plugin**
-3. Choose the ZIP file and click **Install Now**
-4. Activate the plugin
+3.  **Activate:**
+    Activate the plugin through the 'Plugins' menu in WordPress.
 
-### Manual Installation
+## 🚀 Usage
 
-1. Upload the plugin folder to `/wp-content/plugins/`
-2. Activate the plugin through the **Plugins** menu in WordPress
+Once activated, the plugin will typically hook into your theme's default search bars or provide a shortcode/menu item to trigger the AJAX search popup.
+*(Check the plugin settings page under WooCommerce for specific configuration options, if applicable).*
 
-## Configuration
-
-1. Go to **WooCommerce → Settings → Search**
-2. Configure search settings:
-   - Number of results to display
-   - Search fields (title, SKU, description)
-   - Popup appearance
-
-## Usage
-
-The search popup will automatically appear when users type in the search bar. No additional setup required.
-
-### Customization
-
-You can customize the popup appearance by overriding the CSS in your theme:
-
-```css
-.wc-search-popup {
-    /* Your custom styles */
-}
-```
-
-## License
-
-GPL v2 or later
-
-## Author
-
-**Can Ekrem Dura**
-
-[GitHub Profile](https://github.com/canekremdura)
-
----
-
-*Check out my other projects:*
-- [wp-custom-variation-swatches](https://github.com/canekremdura/wp-custom-variation-swatches) - WooCommerce product swatches
-- [Mackolik-Bot](https://github.com/canekremdura/Mackolik-Bot) - Football match data scraper
-- [csv-to-json-cli](https://github.com/canekremdura/csv-to-json-cli) - CSV to JSON converter
+## 🤝 Contributing
+Contributions, bug reports, and feature requests are welcome. Feel free to open an issue or pull request.
